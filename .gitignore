@@ -1,0 +1,15 @@
+﻿# Build outputs
+Installer/Output/
+Installer/Output_Test/
+
+# Backup files
+*.bak
+*.backup*
+*.before_*
+
+# Test installer definitions
+Installer/*Test*.iss
+
+# Temporary files
+*.tmp
+*.log
